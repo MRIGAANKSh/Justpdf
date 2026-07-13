@@ -5,7 +5,7 @@ import path from 'path'
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/pdf-pro/', // Project page: data-analysis-bi.github.io/pdf-pro
+  base: '/', // Project page: data-analysis-bi.github.io/pdf-pro
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),

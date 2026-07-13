@@ -22,6 +22,7 @@ export const SignPDF = () => {
         try {
           const count = await getPDFPageCount(files[0]);
           setPageCount(count);
+          
         } catch (err) {
           setPageCount(1);
         }
