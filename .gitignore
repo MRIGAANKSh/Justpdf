@@ -5,14 +5,11 @@ node_modules
 dist
 
 # Environment files
-.env
-.env.local
-.env.production
 
 # Editor
-.vscode
 .idea
 
 # OS
 .DS_Store
 Thumbs.db
+config.bat

@@ -1,18 +1,18 @@
 # 📄 JustPDF
 
-**A fast, privacy-first, all-in-one PDF toolkit built with React, Vite, and Tailwind CSS.**
+**A fast, privacy-first, open-source PDF toolkit built with React, Vite, and Tailwind CSS.**
 
-<p align="center">
-  <img src="public/banner.jpg" width="100%" alt="JustPDF Banner" />
-</p>
+> Perform powerful PDF operations directly in your browser — no uploads, no tracking, and no compromise on privacy.
 
 ---
 
 ## 🚀 Overview
 
-JustPDF is a modern, browser-based PDF toolkit that lets you perform all common PDF operations without uploading your files to a server.
+JustPDF is an open-source, browser-based PDF toolkit that allows you to perform common PDF operations without sending your documents to any server.
 
-Every operation is processed **locally on your device**, ensuring your documents remain private and secure.
+All processing happens **locally on your device**, ensuring complete privacy, better performance, and full control over your files.
+
+Whether you want to merge PDFs, split documents, compress files, add watermarks, or convert between formats, JustPDF provides a clean and modern experience.
 
 ---
 
@@ -20,60 +20,43 @@ Every operation is processed **locally on your device**, ensuring your documents
 
 ### 📑 PDF Management
 
-* 🔗 Merge multiple PDFs into one document
-* ✂️ Split PDFs by page or page range
-* 🗜️ Compress PDF files while maintaining quality
-* 📄 Reorder, rotate, and delete PDF pages
+- 🔗 Merge multiple PDFs
+- ✂️ Split PDFs by page or page range
+- 🗜️ Compress PDF files
+- 📄 Reorder, rotate, and delete pages
+- 📋 Extract selected pages
 
 ### 🔄 PDF Conversion
 
-* 🖼️ Image to PDF
-* 📄 PDF to Image
-* 📝 Text to PDF
-* 📑 PDF to Text
+- 🖼️ Image → PDF
+- 📄 PDF → Image
+- 📝 Text → PDF
+- 📑 PDF → Text
 
 ### 🔒 Security & Editing
 
-* ✍️ Draw and add signatures
-* 💧 Add text watermarks
-* 🔐 Password-protect PDF files
-* 📋 Extract selected pages
+- ✍️ Add handwritten signatures
+- 💧 Add text watermarks
+- 🔐 Password-protect PDF files
 
 ### ⚡ Highlights
 
-* 🚀 Lightning-fast performance
-* 🔒 100% Client-side processing
-* 🌐 No file uploads
-* 📱 Responsive design
-* 🌙 Light & Dark mode
-* 💻 Cross-platform support
+- 🚀 Fast and lightweight
+- 🔒 100% client-side processing
+- 🌐 No file uploads
+- 📱 Responsive design
+- 🌙 Light & Dark mode
+- 💻 Cross-platform support
+- ❤️ Completely open source
 
 ---
 
 ## 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite" />
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript" />
-</p>
-
----
-
-## 📸 Screenshots
-
-### 🌞 Light Mode
-
-<p align="center">
-  <img src="screenshots/Light mode.png" width="850" />
-</p>
-
-### 🌙 Dark Mode
-
-<p align="center">
-  <img src="screenshots/Dark mode.png" width="850" />
-</p>
+- React
+- Vite
+- Tailwind CSS
+- JavaScript
 
 ---
 
@@ -101,25 +84,25 @@ JustPDF/
 
 ## ⚙️ Getting Started
 
-Clone the repository:
+### Clone the repository
 
 ```bash
 git clone https://github.com/MRIGAANKSh/Justpdf.git
 ```
 
-Install dependencies:
+### Install dependencies
 
 ```bash
 npm install
 ```
 
-Run the development server:
+### Start the development server
 
 ```bash
 npm run dev
 ```
 
-Build for production:
+### Build for production
 
 ```bash
 npm run build
@@ -129,17 +112,41 @@ npm run build
 
 ## 🤝 Contributing
 
-Contributions are welcome!
+Contributions are always welcome!
 
-You can contribute by:
+There are many ways to contribute:
 
-* Adding new PDF tools
-* Improving the UI/UX
-* Fixing bugs
-* Optimizing performance
-* Improving documentation
+- ✨ Add new PDF tools
+- 🎨 Improve the UI/UX
+- 🐛 Fix bugs
+- ⚡ Optimize performance
+- 📚 Improve documentation
+- 🧪 Add tests
+- 🌍 Improve accessibility
+- 💡 Suggest new features
 
-Feel free to open an issue or submit a pull request.
+1. Fork the repository.
+2. Create a new branch.
+3. Commit your changes.
+4. Push your branch.
+5. Open a Pull Request.
+
+Every contribution, big or small, is appreciated.
+
+---
+
+## 🌟 Why Open Source?
+
+JustPDF is built with the belief that privacy-first productivity tools should be freely available to everyone.
+
+By making the project open source, we aim to:
+
+- Promote transparency
+- Encourage community-driven development
+- Make PDF tools accessible to everyone
+- Learn and build together
+
+If you'd like to contribute, we'd love to have you join the project!
 
 ---
 
@@ -149,8 +156,14 @@ This project is licensed under the MIT License.
 
 ---
 
-## ⭐ Support
+## ⭐ Show Your Support
 
-If you find **JustPDF** useful, consider giving the repository a ⭐ on GitHub.
+If you find **JustPDF** useful:
 
-It helps others discover the project and motivates future development.
+- ⭐ Star the repository
+- 🍴 Fork the project
+- 🐛 Report issues
+- 💡 Suggest features
+- 🤝 Contribute code
+
+Your support helps the project grow and reach more developers.
