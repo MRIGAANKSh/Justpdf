@@ -1,179 +1,156 @@
-# 📄 **PDFPro — Privacy‑First, All‑in‑One PDF Toolkit**  
-*A blazing‑fast, privacy‑first PDF toolkit built with React + Vite.*
+# 📄 JustPDF
 
----
+**A fast, privacy-first, all-in-one PDF toolkit built with React, Vite, and Tailwind CSS.**
+
 <p align="center">
-  <img src="public/banner.jpg" width="100%" />
+  <img src="public/banner.jpg" width="100%" alt="JustPDF Banner" />
 </p>
 
+---
 
+## 🚀 Overview
 
-### 🧰 **Tech Stack**
+JustPDF is a modern, browser-based PDF toolkit that lets you perform all common PDF operations without uploading your files to a server.
+
+Every operation is processed **locally on your device**, ensuring your documents remain private and secure.
+
+---
+
+## ✨ Features
+
+### 📑 PDF Management
+
+* 🔗 Merge multiple PDFs into one document
+* ✂️ Split PDFs by page or page range
+* 🗜️ Compress PDF files while maintaining quality
+* 📄 Reorder, rotate, and delete PDF pages
+
+### 🔄 PDF Conversion
+
+* 🖼️ Image to PDF
+* 📄 PDF to Image
+* 📝 Text to PDF
+* 📑 PDF to Text
+
+### 🔒 Security & Editing
+
+* ✍️ Draw and add signatures
+* 💧 Add text watermarks
+* 🔐 Password-protect PDF files
+* 📋 Extract selected pages
+
+### ⚡ Highlights
+
+* 🚀 Lightning-fast performance
+* 🔒 100% Client-side processing
+* 🌐 No file uploads
+* 📱 Responsive design
+* 🌙 Light & Dark mode
+* 💻 Cross-platform support
+
+---
+
+## 🛠️ Tech Stack
+
 <p align="left">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite" />
-  <img src="https://img.shields.io/badge/TailwindCSS-0EA5E9?style=for-the-badge&logo=tailwindcss" />
+  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript" />
 </p>
 
 ---
 
-# 🚀 **Overview**
+## 📸 Screenshots
 
-PDFPro is a blazing‑fast, privacy‑focused PDF toolkit built with React, Vite, and TailwindCSS.
-Every operation — merging, splitting, compressing, converting, watermarking, signing — runs 100% locally in your browser.
-No uploads. No servers. No tracking. Just pure client‑side performance.
-
----
-# 🎥 **Screenshots & Demo**
-
-### 🌐 **Live Demo**  
-👉https://data-analysis-bi.github.io/pdf-pro/
-
-### 🖼️ **Screenshots**
+### 🌞 Light Mode
 
 <p align="center">
-  <img src="screenshots/Light mode.png" width="700" />
-  <br/>
-  <em>LIGHT MODE </em>
+  <img src="screenshots/Light mode.png" width="850" />
 </p>
+
+### 🌙 Dark Mode
 
 <p align="center">
-  <img src="screenshots/Dark mode.png" width="700" />
-  <br/>
-  <em>DARK MODE </em>
+  <img src="screenshots/Dark mode.png" width="850" />
 </p>
----
-
-# ✨ **Features**
-
-🚀 Core PDF Tools
-🔗 Merge PDFs — Combine multiple documents into a single, clean PDF
-
-✂️ Split PDFs — Extract specific pages or split into multiple files
-
-🗜️ Compress PDFs — Reduce file size while preserving quality
-
-🔄 Convert Anything — Images ↔ PDF, Text ↔ PDF
-
-🔧 Reorder Pages — Drag‑and‑drop to rearrange, rotate, or delete pages
-
-🔒 Privacy‑First — All processing happens locally in your browser
-
-⚡ Ultra‑Fast — Powered by Vite and optimized JavaScript utilities
-
-🎨 Modern UI — Clean, responsive TailwindCSS design
-
-🛠️ Advanced Tools
-
-📎 Merge PDF — Combine multiple PDFs into one seamless file
-
-✂️ Split PDF — Extract pages or split into multiple documents
-
-🗜️ Compress PDF — Shrink file size with no uploads required
-
-🖼️ PDF to Image — Convert PDF pages to high‑quality PNG or JPG
-
-🖼️➡️📄 Image to PDF — Turn JPG/PNG images into a PDF instantly
-
-📄 Edit Pages — Rotate, delete, or reorder pages visually
-
-💧 Add Watermark — Apply custom text watermarks — fully offline
-
-🔐 Protect PDF — Add password protection with client‑side encryption
-
-✍️ Sign PDF — Draw or upload your signature and sign instantly
-
-🔍 OCR (Text Extraction) — Extract editable text from scanned PDFs
-
-📦 Batch Processing — Process multiple PDFs at once to save time
 
 ---
 
+## 📂 Project Structure
 
-
-# 🛠️ **Tech Architecture**
-
-PDFPro is built with a modular, scalable architecture:
-
-```
-pdf-pro/
+```text
+JustPDF/
 │
-├── public/              # Static assets
+├── public/
 ├── src/
-│   ├── components/      # Reusable UI components
-│   ├── pages/           # Tool pages (merge, split, compress, etc.)
-│   ├── pdfUtils.js      # Core PDF processing logic
-│   ├── hooks/           # Custom React hooks
-│   ├── styles/          # Tailwind + custom CSS
-│   └── utils/           # Helper utilities
+│   ├── components/
+│   ├── pages/
+│   ├── hooks/
+│   ├── utils/
+│   ├── styles/
+│   └── App.jsx
 │
 ├── index.html
 ├── package.json
 ├── vite.config.js
-└── tailwind.config.js
-
+└── README.md
 ```
-
-### 🧠 **Core Concepts**
-
-- **Client‑side PDF processing** using browser APIs  
-- **Zero‑backend architecture** for maximum privacy  
-- **Optimized bundling** via Vite  
-- **Atomic UI components** for scalability  
-- **Tailwind utility classes** for rapid styling  
 
 ---
 
-# ⚙️ **Getting Started**
+## ⚙️ Getting Started
 
-### 1️⃣ Clone the repo  
+Clone the repository:
+
 ```bash
-git clone https://github.com/data-analysis-bi/pdf-pro.git
-cd pdf-pro
+git clone https://github.com/MRIGAANKSh/Justpdf.git
 ```
 
-### 2️⃣ Install dependencies  
+Install dependencies:
+
 ```bash
 npm install
 ```
 
-### 3️⃣ Start development  
+Run the development server:
+
 ```bash
 npm run dev
 ```
 
-### 4️⃣ Build for production  
+Build for production:
+
 ```bash
 npm run build
 ```
 
 ---
 
-# 🤝 **Contributing**
+## 🤝 Contributing
 
-Contributions are welcome!  
-You can help by:
+Contributions are welcome!
 
-- Adding new PDF tools  
-- Improving UI/UX  
-- Enhancing performance  
-- Fixing bugs  
-- Writing documentation  
+You can contribute by:
 
-Submit a PR anytime.
+* Adding new PDF tools
+* Improving the UI/UX
+* Fixing bugs
+* Optimizing performance
+* Improving documentation
 
----
-
-# 📜 **License**
-
-This project is licensed under the **MIT License**.
+Feel free to open an issue or submit a pull request.
 
 ---
 
-# ⭐ **Support the Project**
+## 📄 License
 
-If you like PDFPro, please consider giving the repo a ⭐  
-It helps visibility and motivates further development.
+This project is licensed under the MIT License.
 
 ---
+
+## ⭐ Support
+
+If you find **JustPDF** useful, consider giving the repository a ⭐ on GitHub.
+
+It helps others discover the project and motivates future development.

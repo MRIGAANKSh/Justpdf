@@ -253,15 +253,15 @@ function App() {
             <div className="logo-icon">
               <FileText size={20} />
             </div>
-            <span className="logo-text">PDFPro</span>
+            <span className="logo-text">JustPdf</span>
           </Link>
           <nav className="header-nav">
             <Link to="/batch" className="nav-link">
               <Layers size={16} /> Batch
             </Link>
-            <button className="btn-install" onClick={handleInstallClick}>
+            {/* <button className="btn-install" onClick={handleInstallClick}>
               <Download size={14} /> Install App
-            </button>
+            </button> */}
             <button className="theme-toggle" onClick={() => setDark(!dark)} aria-label="Toggle theme">
               {dark ? <Sun size={18} /> : <Moon size={18} />}
             </button>
